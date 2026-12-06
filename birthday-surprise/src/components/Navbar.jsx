@@ -12,7 +12,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <a href="#home" className="nav-brand">
-        A Little Piece of Us ♡
+        Patty's Birthday ♡
       </a>
 
       <div className="nav-links">
